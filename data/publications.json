@@ -1586,6 +1586,23 @@
   },
   {
    "type": "conf-kr",
+   "no": "114",
+   "year": "2026",
+   "authors": "김정현, 김동빈, 심현수, 주환이, 현관우, 안석영, 권순조",
+   "title": "궤도차량 보기륜의 3차원 응력장 예측을 위한 대리모델 개발",
+   "topics": "ai",
+   "venue": "한국정밀공학회 2026 추계학술대회",
+   "details": "창원 CECO, 창원, 2026.12.02~04. (12.04.)",
+   "date": "2026-12-04",
+   "presentation": "poster",
+   "status": "presented",
+   "link": "",
+   "note": "",
+   "extra_label": "",
+   "extra_link": ""
+  },
+  {
+   "type": "conf-kr",
    "no": "113",
    "year": "2026",
    "authors": "박현석, 권순조",

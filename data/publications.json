@@ -1129,7 +1129,7 @@
    "type": "conf-intl",
    "no": "30",
    "year": "2026",
-   "authors": "S. Kwon, H. Park",
+   "authors": "H. Park, S. Kwon",
    "title": "Preference-aware Part Decomposition for Additive Manufacturing via Reinforcement Learning from Human Feedback",
    "topics": "am; rl",
    "venue": "ISDAM 2026",

@@ -15,7 +15,8 @@
   "link",
   "affiliation",
   "history",
-  "lab"
+  "lab",
+  "research"
  ],
  "items": [
   {
@@ -31,7 +32,8 @@
    "link": "https://sites.google.com/view/adam-pnu/team/professor",
    "affiliation": "부산대학교 기계공학부 (지능형제조시스템전공)",
    "history": "",
-   "lab": "ADAM Lab@PNU"
+   "lab": "ADAM Lab@PNU",
+   "research": "AI-driven design automation · Design for additive manufacturing"
   },
   {
    "name_ko": "",
@@ -46,11 +48,12 @@
    "link": "https://www.linkedin.com/in/ragulgandhi1990/",
    "affiliation": "",
    "history": "",
-   "lab": "ADAM Lab@PNU"
+   "lab": "ADAM Lab@PNU",
+   "research": "LLM multi-agent part redesign for additive manufacturing"
   },
   {
    "name_ko": "전예성",
-   "name_en": "",
+   "name_en": "Yeseong Jeon",
    "role": "ms",
    "position": "석사과정(금오공대)",
    "start": "2025-03",
@@ -61,11 +64,12 @@
    "link": "",
    "affiliation": "",
    "history": "",
-   "lab": "ADAM Lab@PNU"
+   "lab": "ADAM Lab@PNU",
+   "research": "Machining feature recognition in 3D CAD · Additive manufacturing design"
   },
   {
    "name_ko": "박현석",
-   "name_en": "",
+   "name_en": "Hyeonseok Park",
    "role": "ms-phd",
    "position": "석박사통합과정",
    "start": "2026-09",
@@ -76,11 +80,12 @@
    "link": "",
    "affiliation": "",
    "history": "",
-   "lab": "ADAM Lab@PNU"
+   "lab": "ADAM Lab@PNU",
+   "research": "Reinforcement learning for additive manufacturing part decomposition"
   },
   {
    "name_ko": "김정현",
-   "name_en": "",
+   "name_en": "Jeonghyeon Kim",
    "role": "ms",
    "position": "석사과정",
    "start": "2026-09",
@@ -91,11 +96,12 @@
    "link": "",
    "affiliation": "",
    "history": "",
-   "lab": "ADAM Lab@PNU"
+   "lab": "ADAM Lab@PNU",
+   "research": "Surrogate modeling for 3D stress prediction"
   },
   {
    "name_ko": "예브게니 유가이",
-   "name_en": "",
+   "name_en": "Yevgeniy Yugai",
    "role": "ms",
    "position": "석사과정",
    "start": "2026-09",
@@ -106,11 +112,12 @@
    "link": "",
    "affiliation": "",
    "history": "",
-   "lab": "ADAM Lab@PNU"
+   "lab": "ADAM Lab@PNU",
+   "research": "LLM multi-agent part redesign for additive manufacturing"
   },
   {
    "name_ko": "김동빈",
-   "name_en": "",
+   "name_en": "Dongbin Kim",
    "role": "undergrad",
    "position": "학사과정",
    "start": "2026-03",
@@ -121,11 +128,12 @@
    "link": "",
    "affiliation": "",
    "history": "",
-   "lab": "ADAM Lab@PNU"
+   "lab": "ADAM Lab@PNU",
+   "research": "CAD-based manufacturing process classification"
   },
   {
    "name_ko": "문광민",
-   "name_en": "",
+   "name_en": "Gwangmin Moon",
    "role": "undergrad",
    "position": "학사과정",
    "start": "2026-03",
@@ -136,11 +144,12 @@
    "link": "",
    "affiliation": "",
    "history": "",
-   "lab": "ADAM Lab@PNU"
+   "lab": "ADAM Lab@PNU",
+   "research": "Manufacturing process selection from 3D CAD models using VLMs and LLMs"
   },
   {
    "name_ko": "심현수",
-   "name_en": "",
+   "name_en": "Hyeonsu Shim",
    "role": "undergrad",
    "position": "학사과정",
    "start": "2026-03",
@@ -151,11 +160,12 @@
    "link": "",
    "affiliation": "",
    "history": "",
-   "lab": "ADAM Lab@PNU"
+   "lab": "ADAM Lab@PNU",
+   "research": "Machining setup planning with VLM review"
   },
   {
    "name_ko": "박우준",
-   "name_en": "",
+   "name_en": "Woo-Jun Park",
    "role": "undergrad",
    "position": "학사과정",
    "start": "2026-04",
@@ -166,11 +176,12 @@
    "link": "",
    "affiliation": "",
    "history": "",
-   "lab": "ADAM Lab@PNU"
+   "lab": "ADAM Lab@PNU",
+   "research": "Assembly disassembly sequence planning with reinforcement learning"
   },
   {
    "name_ko": "김보성",
-   "name_en": "",
+   "name_en": "Boseong Kim",
    "role": "undergrad",
    "position": "학사과정",
    "start": "2026-05",
@@ -181,11 +192,12 @@
    "link": "",
    "affiliation": "",
    "history": "",
-   "lab": "ADAM Lab@PNU"
+   "lab": "ADAM Lab@PNU",
+   "research": ""
   },
   {
    "name_ko": "류경호",
-   "name_en": "",
+   "name_en": "Kyeong-Ho Ryu",
    "role": "undergrad",
    "position": "학사과정",
    "start": "2026-11",
@@ -196,11 +208,12 @@
    "link": "",
    "affiliation": "",
    "history": "",
-   "lab": "ADAM Lab@PNU"
+   "lab": "ADAM Lab@PNU",
+   "research": ""
   },
   {
    "name_ko": "김호건",
-   "name_en": "",
+   "name_en": "Hogeon Kim",
    "role": "undergrad",
    "position": "학사과정",
    "start": "2026-11",
@@ -211,11 +224,12 @@
    "link": "",
    "affiliation": "",
    "history": "",
-   "lab": "ADAM Lab@PNU"
+   "lab": "ADAM Lab@PNU",
+   "research": ""
   },
   {
    "name_ko": "이화정",
-   "name_en": "",
+   "name_en": "Hwajeong Lee",
    "role": "undergrad",
    "position": "학사과정",
    "start": "2026-11",
@@ -226,7 +240,8 @@
    "link": "",
    "affiliation": "",
    "history": "",
-   "lab": "ADAM Lab@PNU"
+   "lab": "ADAM Lab@PNU",
+   "research": ""
   },
   {
    "name_ko": "김군찬",
@@ -241,7 +256,8 @@
    "link": "",
    "affiliation": "(주)나비프라",
    "history": "학부 연구생 (2023.03 ~ 2024.02), 석사 졸업 (2024.03 ~ 2026.02)",
-   "lab": "DADI Lab@KIT"
+   "lab": "DADI Lab@KIT",
+   "research": ""
   },
   {
    "name_ko": "고민석",
@@ -256,7 +272,8 @@
    "link": "",
    "affiliation": "HD한국조선해양 차세대통합플랫폼개발부",
    "history": "학부 연구생 (2022.08 ~ 2023.02), 석사 졸업 (2023.03 ~ 2025.02)",
-   "lab": "DADI Lab@KIT"
+   "lab": "DADI Lab@KIT",
+   "research": ""
   },
   {
    "name_ko": "윤영준",
@@ -271,7 +288,8 @@
    "link": "",
    "affiliation": "한국화낙(주)",
    "history": "학부 연구생 (2022.02 ~ 2024.02), 석사과정 (2024.03 ~ 2024.08)",
-   "lab": "DADI Lab@KIT"
+   "lab": "DADI Lab@KIT",
+   "research": ""
   },
   {
    "name_ko": "한혜련",
@@ -286,7 +304,8 @@
    "link": "",
    "affiliation": "",
    "history": "석사과정 (2022.09 ~ 2023.08)",
-   "lab": "DADI Lab@KIT"
+   "lab": "DADI Lab@KIT",
+   "research": ""
   },
   {
    "name_ko": "이초빈",
@@ -301,7 +320,8 @@
    "link": "",
    "affiliation": "",
    "history": "학부 연구생 (2025.01 ~ 2026.02)",
-   "lab": "DADI Lab@KIT"
+   "lab": "DADI Lab@KIT",
+   "research": ""
   },
   {
    "name_ko": "김태길",
@@ -316,7 +336,8 @@
    "link": "",
    "affiliation": "",
    "history": "학부 연구생 (2025.06 ~ 2026.01)",
-   "lab": "DADI Lab@KIT"
+   "lab": "DADI Lab@KIT",
+   "research": ""
   },
   {
    "name_ko": "한서희",
@@ -331,7 +352,8 @@
    "link": "",
    "affiliation": "",
    "history": "학부 연구생 (2024.01 ~ 2025.06)",
-   "lab": "DADI Lab@KIT"
+   "lab": "DADI Lab@KIT",
+   "research": ""
   },
   {
    "name_ko": "정순겸",
@@ -346,7 +368,8 @@
    "link": "",
    "affiliation": "",
    "history": "학부 연구생 (2024.01 ~ 2024.11)",
-   "lab": "DADI Lab@KIT"
+   "lab": "DADI Lab@KIT",
+   "research": ""
   },
   {
    "name_ko": "김재연",
@@ -361,7 +384,8 @@
    "link": "",
    "affiliation": "LS이모빌리티솔루션(주)",
    "history": "학부 연구생 (2022.02 ~ 2024.02)",
-   "lab": "DADI Lab@KIT"
+   "lab": "DADI Lab@KIT",
+   "research": ""
   },
   {
    "name_ko": "이상명",
@@ -376,7 +400,8 @@
    "link": "",
    "affiliation": "(주)THN 하네스 와이어링 설계팀",
    "history": "학부 연구생 (2022.04 ~ 2023.06)",
-   "lab": "DADI Lab@KIT"
+   "lab": "DADI Lab@KIT",
+   "research": ""
   },
   {
    "name_ko": "이주은",
@@ -391,7 +416,8 @@
    "link": "",
    "affiliation": "",
    "history": "학부 연구생 (2021.04 ~ 2022.03)",
-   "lab": "DADI Lab@KIT"
+   "lab": "DADI Lab@KIT",
+   "research": ""
   },
   {
    "name_ko": "노태환",
@@ -406,7 +432,8 @@
    "link": "",
    "affiliation": "",
    "history": "학부 연구생 (2021.03 ~ 2022.02)",
-   "lab": "DADI Lab@KIT"
+   "lab": "DADI Lab@KIT",
+   "research": ""
   },
   {
    "name_ko": "김현식",
@@ -421,7 +448,8 @@
    "link": "",
    "affiliation": "한화오션(주) (구 DSME정보시스템(주)) 설계정보팀",
    "history": "학부 연구생 (2021.03 ~ 2022.08)",
-   "lab": "DADI Lab@KIT"
+   "lab": "DADI Lab@KIT",
+   "research": ""
   }
  ]
 }
